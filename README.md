@@ -39,4 +39,16 @@ Successfully hosted and accessed a static website using Amazon S3.
 - JSON bucket policies
 - Public access management
 - Basic AWS troubleshooting
+## Project Screenshots
 
+### 1. Static Website Hosting Enabled
+![Static Website Hosting](01-static-website-hosting.png)
+
+### 2. index.html Uploaded to S3
+![index.html Uploaded](02-index-file-uploaded.png)
+
+### 3. S3 Bucket Policy
+![S3 Bucket Policy](03-bucket-policy.png)
+
+### 4. Live Website
+![Live Website](04-live-website.png)
