@@ -1,7 +1,4 @@
-# amazon-s3-static-website
-Static website hosting using Amazon S3
-
-# Static Website Hosting Using Amazon S3
+# PROJECT 1- Static Website Hosting Using Amazon S3
 
 ## Project Overview
 This project demonstrates how to host a static website using Amazon S3. The website is created using HTML and made accessible through an Amazon S3 website endpoint.
